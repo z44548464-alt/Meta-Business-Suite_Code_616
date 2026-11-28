@@ -38042,5 +38042,41 @@
         "categorie": "Oil",
         "image_url": "https://res.cloudinary.com/qa6nkdi8/image/upload/v1795870316/actualites_financieres/kqpiw3f3z0kdi5bipgtp.jpg",
         "publie_le": "2026-11-28T12:52:11.899688+00:00"
+    },
+    "OilPrice_Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign_2026-11-28 18:00": {
+        "source": "OilPrice",
+        "titre": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+        "date": "2026-11-28 18:00",
+        "note": 80,
+        "categorie": "Stocks",
+        "image_url": "https://res.cloudinary.com/qa6nkdi8/image/upload/v1795893771/actualites_financieres/neqlgqooype9ohckl6d2.jpg",
+        "publie_le": "2026-11-28T19:23:04.431057+00:00"
+    },
+    "OilPrice_New York Bets $228 Million on the Future of Offshore Wind_2026-11-28 16:00": {
+        "source": "OilPrice",
+        "titre": "New York Bets $228 Million on the Future of Offshore Wind",
+        "date": "2026-11-28 16:00",
+        "note": 80,
+        "categorie": "Economic news",
+        "image_url": "https://res.cloudinary.com/qa6nkdi8/image/upload/v1795893805/actualites_financieres/xzxhjouxbfjdi9vxyklx.jpg",
+        "publie_le": "2026-11-28T19:23:38.480329+00:00"
+    },
+    "Bloomberg Markets_Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets_2026-11-28 14:39": {
+        "source": "Bloomberg Markets",
+        "titre": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
+        "date": "2026-11-28 14:39",
+        "note": 80,
+        "categorie": "Central banks",
+        "image_url": "https://res.cloudinary.com/qa6nkdi8/image/upload/v1795893840/actualites_financieres/vvp2uxp3jgl6xh9su21e.jpg",
+        "publie_le": "2026-11-28T19:24:14.301976+00:00"
+    },
+    "Financial Times Markets_Argentina loses bid to halt Falklands oil drilling_2026-11-28 14:07": {
+        "source": "Financial Times Markets",
+        "titre": "Argentina loses bid to halt Falklands oil drilling",
+        "date": "2026-11-28 14:07",
+        "note": 80,
+        "categorie": "Oil",
+        "image_url": "https://res.cloudinary.com/qa6nkdi8/image/upload/v1795893873/actualites_financieres/ltnish6jp4sm8fk9hh7s.jpg",
+        "publie_le": "2026-11-28T19:24:48.338887+00:00"
     }
 }
