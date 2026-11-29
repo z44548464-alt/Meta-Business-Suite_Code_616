@@ -38096,5 +38096,23 @@
         "categorie": "Economic news",
         "image_url": "https://res.cloudinary.com/qa6nkdi8/image/upload/v1795913926/actualites_financieres/gso34ctidgl3auhomyga.jpg",
         "publie_le": "2026-11-29T00:59:01.693148+00:00"
+    },
+    "Financial Times_China’s green energy trading revolution_2026-11-29 01:16": {
+        "source": "Financial Times",
+        "titre": "China’s green energy trading revolution",
+        "date": "2026-11-29 01:16",
+        "note": 80,
+        "categorie": "Economic news",
+        "image_url": "https://res.cloudinary.com/qa6nkdi8/image/upload/v1795917463/actualites_financieres/wsy1m04wphbthq1hunzh.jpg",
+        "publie_le": "2026-11-29T01:57:59.728951+00:00"
+    },
+    "Bloomberg Markets_Plunging Fuel Prices Bring Relief for Drivers and Central Banks_2026-11-28 10:00": {
+        "source": "Bloomberg Markets",
+        "titre": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
+        "date": "2026-11-28 10:00",
+        "note": 80,
+        "categorie": "Oil",
+        "image_url": "https://res.cloudinary.com/qa6nkdi8/image/upload/v1795917530/actualites_financieres/jpnefmyybmihc9czx4sd.jpg",
+        "publie_le": "2026-11-29T01:59:05.995577+00:00"
     }
 }
