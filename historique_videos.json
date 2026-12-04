@@ -2864,7 +2864,10 @@
         "122213391050988135",
         "122213581958988135",
         "122213582246988135",
-        "122213582540988135"
+        "122213582540988135",
+        "122213602382988135",
+        "122213602676988135",
+        "122213602862988135"
     ],
     "videos": [
         {
@@ -18136,6 +18139,25 @@
             "musique": "news_musique5.mp3.mp3",
             "transitions": [
                 "slideleft",
+                "slideright"
+            ],
+            "source": "page Facebook"
+        },
+        {
+            "date": "2026-12-04T15:35:44.109217+00:00",
+            "post_ids": [
+                "122213602382988135",
+                "122213602676988135",
+                "122213602862988135"
+            ],
+            "facebook_video_id": "1879681949644678",
+            "instagram_media_id": "17929426977203933",
+            "youtube_video_id": null,
+            "tiktok": true,
+            "duree_s": 13.9,
+            "musique": "news_musique4.mp3.mp3",
+            "transitions": [
+                "slidedown",
                 "slideright"
             ],
             "source": "page Facebook"
